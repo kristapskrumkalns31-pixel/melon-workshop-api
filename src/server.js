@@ -1,55 +1,54 @@
 const express = require("express");
-const { createClient } = require("@supabase/supabase-js");
+const cors = require("cors");
+const fs = require("fs");
+const path = require("path");
+require("dotenv").config();
 
 const app = express();
-app.use(express.json());
-
 const PORT = process.env.PORT || 3000;
 
-const SUPABASE_URL = process.env.SUPABASE_URL;
+const manifestPath = path.join(
+  __dirname,
+  "../data/manifest.json"
+);
+
+const SUPABASE_URL = process.env.SUPABASE_URL?.replace(/\/+$/, "");
 const SUPABASE_SERVICE_ROLE_KEY =
   process.env.SUPABASE_SERVICE_ROLE_KEY;
 
 const SUPABASE_BUCKET = "Workshop";
 
-if (!SUPABASE_URL || !SUPABASE_SERVICE_ROLE_KEY) {
-  console.error("Missing Supabase environment variables.");
-  process.exit(1);
-}
+const allowedFolders = [
+  "Mods",
+  "ModImages",
+  "Saves",
+  "SaveImages"
+];
 
-const supabase = createClient(
-  SUPABASE_URL,
-  SUPABASE_SERVICE_ROLE_KEY
-);
-
-const path = require("path");
-const fs = require("fs");
-
-const MANIFEST_PATH = path.join(
-  __dirname,
-  "..",
-  "data",
-  "manifest.json"
-);
+app.use(cors());
+app.use(express.json());
 
 function getManifest() {
-  const raw = fs.readFileSync(MANIFEST_PATH, "utf8");
-  return JSON.parse(raw);
+  return JSON.parse(
+    fs.readFileSync(manifestPath, "utf8")
+  );
 }
 
-// Health check
-app.get("/health", (req, res) => {
+app.get("/", (req, res) => {
   res.json({
-    status: "ok",
-    service: "melon-workshop-api"
+    name: "Melon Sandbox Workshop API",
+    status: "online"
   });
 });
 
-// Current manifest
+app.get("/health", (req, res) => {
+  res.json({ status: "ok" });
+});
+
+// Full manifest
 app.get("/api/content/manifest/current", (req, res) => {
   try {
-    const manifest = getManifest();
-    res.json(manifest);
+    res.json(getManifest());
   } catch (error) {
     console.error("Manifest error:", error);
     res.status(500).json({
@@ -58,7 +57,7 @@ app.get("/api/content/manifest/current", (req, res) => {
   }
 });
 
-// Current manifest version
+// Manifest version
 app.get(
   "/api/content/manifest/current/version",
   (req, res) => {
@@ -78,77 +77,92 @@ app.get(
   }
 );
 
-// Download files from Supabase Storage
-app.get(
-  "/storage/:folder/:filename",
-  async (req, res) => {
-    try {
-      const folder = req.params.folder;
-      const filename = req.params.filename;
-
-      const allowedFolders = [
-        "Mods",
-        "ModImages",
-        "Saves",
-        "SaveImages"
-      ];
-
-      if (!allowedFolders.includes(folder)) {
-        return res.status(400).json({
-          error: "Invalid storage folder"
-        });
-      }
-
-      if (
-        filename.includes("/") ||
-        filename.includes("\\") ||
-        filename === "." ||
-        filename === ".."
-      ) {
-        return res.status(400).json({
-          error: "Invalid filename"
-        });
-      }
-
-      const storagePath = `${folder}/${filename}`;
-
-      const { data, error } = await supabase.storage
-        .from(SUPABASE_BUCKET)
-        .download(storagePath);
-
-      if (error) {
-        console.error("Supabase download error:", error);
-        return res.status(404).json({
-          error: "File not found"
-        });
-      }
-
-      const buffer = Buffer.from(
-        await data.arrayBuffer()
-      );
-
-      res.setHeader("Content-Length", buffer.length);
-      res.setHeader(
-        "Content-Type",
-        "application/octet-stream"
-      );
-      res.setHeader(
-        "Cache-Control",
-        "public, max-age=3600"
-      );
-
-      res.status(200).send(buffer);
-    } catch (error) {
-      console.error("Storage route error:", error);
-      res.status(500).json({
-        error: "Storage download failed"
+// Supabase file download
+app.get("/storage/:folder/:filename", async (req, res) => {
+  try {
+    if (!SUPABASE_URL || !SUPABASE_SERVICE_ROLE_KEY) {
+      return res.status(500).json({
+        error: "Supabase environment variables are missing"
       });
     }
-  }
-);
 
-app.listen(PORT, () => {
+    const { folder, filename } = req.params;
+
+    if (!allowedFolders.includes(folder)) {
+      return res.status(404).json({
+        error: "Folder not found"
+      });
+    }
+
+    if (
+      !filename ||
+      filename.includes("/") ||
+      filename.includes("\\") ||
+      filename === "." ||
+      filename === ".."
+    ) {
+      return res.status(400).json({
+        error: "Invalid filename"
+      });
+    }
+
+    const filePath =
+      `${folder}/${encodeURIComponent(filename)}`;
+
+    const storageUrl =
+      `${SUPABASE_URL}/storage/v1/object/` +
+      `${SUPABASE_BUCKET}/${filePath}`;
+
+    const response = await fetch(storageUrl, {
+      headers: {
+        apikey: SUPABASE_SERVICE_ROLE_KEY,
+        Authorization: `Bearer ${SUPABASE_SERVICE_ROLE_KEY}`
+      }
+    });
+
+    if (!response.ok) {
+      console.error(
+        "Supabase error:",
+        response.status,
+        await response.text()
+      );
+
+      return res.status(
+        response.status === 404 ? 404 : 502
+      ).json({
+        error: "Could not retrieve file from storage"
+      });
+    }
+
+    const buffer = Buffer.from(
+      await response.arrayBuffer()
+    );
+
+    res.setHeader(
+      "Content-Type",
+      response.headers.get("content-type") ||
+      "application/octet-stream"
+    );
+
+    res.setHeader("Content-Length", buffer.length);
+    res.setHeader(
+      "Cache-Control",
+      "public, max-age=3600"
+    );
+
+    return res.status(200).send(buffer);
+
+  } catch (error) {
+    console.error("Storage error:", error);
+
+    return res.status(500).json({
+      error: "Storage request failed"
+    });
+  }
+});
+
+app.listen(PORT, "0.0.0.0", () => {
   console.log(
-    `Melon Workshop API running on port ${PORT}`
+    `Workshop API running on port ${PORT}`
   );
 });
