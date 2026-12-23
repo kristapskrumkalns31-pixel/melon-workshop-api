@@ -1,13 +1,13 @@
 {
   "manifestId": "6b52caaa-dd6d-46cc-967a-17eb4f14a76f",
   "startDate": 1693381560000,
-  "version": 6,
-  "expirationDate": 1693356800000,
+  "version": 7,
+  "expirationDate": 1693348000000,
   "mods": [
     {
       "modId": "0c4a617f-ced4-4c35-99ca-83e3564a3b40",
       "author": "Unknown",
-      "name": "abandoned jail",
+      "name": "abandoned",
       "type": "free",
       "descriptions": [],
       "iconURL": "https://melon-workshop-api.onrender.com/storage/ModImages/aez5.png",
