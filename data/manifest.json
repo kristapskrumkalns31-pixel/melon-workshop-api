@@ -1,13 +1,13 @@
 {
   "manifestId": "6b52caaa-dd6d-46cc-967a-17eb4f14a76f",
   "startDate": 1693381560000,
-  "version": 5,
-  "expirationDate": 1893456000000,
+  "version": 6,
+  "expirationDate": 1693356800000,
   "mods": [
     {
       "modId": "0c4a617f-ced4-4c35-99ca-83e3564a3b40",
       "author": "Unknown",
-      "name": "Nef gun",
+      "name": "abandoned jail",
       "type": "free",
       "descriptions": [],
       "iconURL": "https://melon-workshop-api.onrender.com/storage/ModImages/aez5.png",
@@ -17,8 +17,8 @@
     {
       "modId": "7b6abd2c-a642-47c7-863e-277aa6477e9c",
       "author": "CaCTuS",
-      "name": "Shark",
-      "type": "free",
+      "name": "train",
+      "type": "rewardedAds",
       "descriptions": ["3 layer", "Beautiful"],
       "iconURL": "https://melon-workshop-api.onrender.com/storage/ModImages/aez4.png",
       "contentURL": "https://melon-workshop-api.onrender.com/storage/Mods/Shark.melmod",
@@ -27,7 +27,7 @@
     {
       "modId": "48d3378d-202f-4995-9952-aeae76bcb68f",
       "author": "CaCTuS",
-      "name": "Cactus",
+      "name": "loki",
       "type": "free",
       "descriptions": ["Three-layer", "Looks like Cactus item"],
       "iconURL": "https://melon-workshop-api.onrender.com/storage/ModImages/aez3.png",
