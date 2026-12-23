@@ -11,7 +11,7 @@ const manifestPath = path.join(__dirname, "../data/manifest.json");
 
 const SUPABASE_URL = process.env.SUPABASE_URL?.replace(/\/+$/, "");
 const SUPABASE_SERVICE_ROLE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY;
-const SUPABASE_BUCKET = "workshop";
+const SUPABASE_BUCKET = "Workshop";
 
 const allowedFolders = [
   "Mods",
