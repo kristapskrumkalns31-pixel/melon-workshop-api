@@ -1,12 +1,12 @@
 {
   "manifestId": "6b52caaa-dd6d-46cc-967a-17eb4f14a76f",
   "startDate": 1798753380,
-  "version": 2,
+  "version": 3,
   "expirationDate": 1798148580,
   "mods": [
     {
       "modId": "0c4a617f-ced4-4c35-99ca-83e3564a3b40",
-      "author": "Penis",
+      "author": "verity",
       "name": "Nef Gun",
       "type": "free",
       "descriptions": ["great for rp","beautiful"],
