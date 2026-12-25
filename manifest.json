@@ -1,0 +1,110 @@
+{
+  "manifestId": "6b52caaa-dd6d-46cc-967a-17eb4f14a76f",
+  "startDate": 1693381560000,
+  "version": 6,
+  "expirationDate": 1693456000000,
+  "mods": [
+    {
+      "modId": "6f3a5d21-7d7a-4f6b-9a41-000000000001",
+      "author": "ItchyLoveking",
+      "name": "Nef gun",
+      "type": "free",
+      "descriptions": ["good for rp","shoots best","Beautiful"],
+      "iconURL": "https://melon-workshop-api.onrender.com/ModImages/aez5.png",
+      "contentURL": "https://melon-workshop-api.onrender.com/Mods/nef-gun.melmod",
+      "fileSize": 59331
+    },
+    {
+      "modId": "6f3a5d21-7d7a-4f6b-9a41-000000000002",
+      "author": "Cactus",
+      "name": "Shark",
+      "type": "free",
+      "descriptions": ["3 layered","Beautiful"],
+      "iconURL": "https://melon-workshop-api.onrender.com/ModImages/aez4.png",
+      "contentURL": "https://melon-workshop-api.onrender.com/Mods/shark.melmod",
+      "fileSize": 43008
+    },
+    {
+      "modId": "6f3a5d21-7d7a-4f6b-9a41-000000000003",
+      "author": "Trashion-fanner",
+      "name": "Cactus",
+      "type": "free",
+      "descriptions": ["three-layered","looks like a cactus"],
+      "iconURL": "https://melon-workshop-api.onrender.com/ModImages/aez3.png",
+      "contentURL": "https://melon-workshop-api.onrender.com/Mods/cactus.melmod",
+      "fileSize": 28897
+    },
+    {
+      "modId": "6f3a5d21-7d7a-4f6b-9a41-000000000004",
+      "author": "Fruitsmogger",
+      "name": "Firefly",
+      "type": "free",
+      "descriptions": ["shoots","detailed"],
+      "iconURL": "https://melon-workshop-api.onrender.com/ModImages/aez2.png",
+      "contentURL": "https://melon-workshop-api.onrender.com/Mods/firefly.melmod",
+      "fileSize": 32010
+    },
+    {
+      "modId": "6f3a5d21-7d7a-4f6b-9a41-000000000005",
+      "author": "Naggeradds",
+      "name": "Logger",
+      "type": "free",
+      "descriptions": ["logs trees","Beautiful design"],
+      "iconURL": "https://melon-workshop-api.onrender.com/ModImages/aez1.png",
+      "contentURL": "https://melon-workshop-api.onrender.com/Mods/logger.melmod",
+      "fileSize": 22477
+    }
+  ],
+  "saves": [
+    {
+      "saveId": "7f3a5d21-7d7a-4f6b-9a41-000000000001",
+      "author": "Replicationastigon",
+      "name": "Dunkleosteus",
+      "type": "free",
+      "descriptions": ["destroys","best for roleplays","superior design"],
+      "iconURL": "https://melon-workshop-api.onrender.com/SaveImages/aeb5.png",
+      "contentURL": "https://melon-workshop-api.onrender.com/Saves/dunkleosteus.melsave",
+      "fileSize": 753531
+    },
+    {
+      "saveId": "7f3a5d21-7d7a-4f6b-9a41-000000000002",
+      "author": "Kliokraktestan",
+      "name": "12 cylinder engine",
+      "type": "free",
+      "descriptions": ["12 cylinder engine"],
+      "iconURL": "https://melon-workshop-api.onrender.com/SaveImages/aeb4.png",
+      "contentURL": "https://melon-workshop-api.onrender.com/Saves/12-cylinder-engine.melsave",
+      "fileSize": 342927
+    },
+    {
+      "saveId": "7f3a5d21-7d7a-4f6b-9a41-000000000003",
+      "author": "Rogin",
+      "name": "Axitcatz gen 2",
+      "type": "free",
+      "descriptions": ["generational z","destroys melons"],
+      "iconURL": "https://melon-workshop-api.onrender.com/SaveImages/aeb3.png",
+      "contentURL": "https://melon-workshop-api.onrender.com/Saves/axitcatz-gen-2.melsave",
+      "fileSize": 453335
+    },
+    {
+      "saveId": "7f3a5d21-7d7a-4f6b-9a41-000000000004",
+      "author": "Pliosta",
+      "name": "Typhoon K AC",
+      "type": "free",
+      "descriptions": ["goes foward/reverse","good for rp"],
+      "iconURL": "https://melon-workshop-api.onrender.com/SaveImages/aeb2.png",
+      "contentURL": "https://melon-workshop-api.onrender.com/Saves/typhoon-k-ac.melsave",
+      "fileSize": 414689
+    },
+    {
+      "saveId": "7f3a5d21-7d7a-4f6b-9a41-000000000005",
+      "author": "Trio-DC",
+      "name": "Lighthouse",
+      "type": "free",
+      "descriptions": ["highly detailed design","Beautiful"],
+      "iconURL": "https://melon-workshop-api.onrender.com/SaveImages/aeb1.png",
+      "contentURL": "https://melon-workshop-api.onrender.com/Saves/lighthouse.melsave",
+      "fileSize": 775444
+    }
+  ]
+}

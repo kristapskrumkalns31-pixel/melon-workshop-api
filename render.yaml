@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: melon-workshop-api
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    disk:
+      name: workshop-storage
+      mountPath: /var/data/workshop
+      sizeGB: 2
+    envVars:
+      - key: STORAGE_DIR
+        value: /var/data/workshop
+      - key: MANIFEST_PATH
+        value: /opt/render/project/src/manifest.json
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: ADMIN_TOKEN
+        sync: false
+      - key: SUPABASE_BUCKET
+        value: Workshop
