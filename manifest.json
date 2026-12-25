@@ -1,0 +1,110 @@
+{
+  "manifestId": "6b52caaa-dd6d-46cc-967a-17eb4f14a76f",
+  "startDate": 1693381560000,
+  "version": 6,
+  "expirationDate": 1893456000000,
+  "mods": [
+    {
+      "modId": "6f3a5d21-7d7a-4f6b-9a41-000000000001",
+      "author": "REPLACE_AUTHOR",
+      "name": "Nef gun",
+      "type": "free",
+      "descriptions": [],
+      "iconURL": "/ModImages/aez5.png",
+      "contentURL": "/Mods/nef-gun.melmod",
+      "fileSize": 59331
+    },
+    {
+      "modId": "6f3a5d21-7d7a-4f6b-9a41-000000000002",
+      "author": "REPLACE_AUTHOR",
+      "name": "Shark",
+      "type": "free",
+      "descriptions": [],
+      "iconURL": "/ModImages/aez4.png",
+      "contentURL": "/Mods/shark.melmod",
+      "fileSize": 43008
+    },
+    {
+      "modId": "6f3a5d21-7d7a-4f6b-9a41-000000000003",
+      "author": "REPLACE_AUTHOR",
+      "name": "Cactus",
+      "type": "free",
+      "descriptions": [],
+      "iconURL": "/ModImages/aez3.png",
+      "contentURL": "/Mods/cactus.melmod",
+      "fileSize": 28897
+    },
+    {
+      "modId": "6f3a5d21-7d7a-4f6b-9a41-000000000004",
+      "author": "REPLACE_AUTHOR",
+      "name": "Firefly",
+      "type": "free",
+      "descriptions": [],
+      "iconURL": "/ModImages/aez2.png",
+      "contentURL": "/Mods/firefly.melmod",
+      "fileSize": 32010
+    },
+    {
+      "modId": "6f3a5d21-7d7a-4f6b-9a41-000000000005",
+      "author": "REPLACE_AUTHOR",
+      "name": "Logger",
+      "type": "free",
+      "descriptions": [],
+      "iconURL": "/ModImages/aez1.png",
+      "contentURL": "/Mods/logger.melmod",
+      "fileSize": 22477
+    }
+  ],
+  "saves": [
+    {
+      "saveId": "7f3a5d21-7d7a-4f6b-9a41-000000000001",
+      "author": "REPLACE_AUTHOR",
+      "name": "Dunkleosteus",
+      "type": "free",
+      "descriptions": [],
+      "iconURL": "/SaveImages/aeb5.png",
+      "contentURL": "/Saves/dunkleosteus.melsave",
+      "fileSize": 753531
+    },
+    {
+      "saveId": "7f3a5d21-7d7a-4f6b-9a41-000000000002",
+      "author": "REPLACE_AUTHOR",
+      "name": "12 cylinder engine",
+      "type": "free",
+      "descriptions": [],
+      "iconURL": "/SaveImages/aeb4.png",
+      "contentURL": "/Saves/12-cylinder-engine.melsave",
+      "fileSize": 342927
+    },
+    {
+      "saveId": "7f3a5d21-7d7a-4f6b-9a41-000000000003",
+      "author": "REPLACE_AUTHOR",
+      "name": "Axitcatz gen 2",
+      "type": "free",
+      "descriptions": [],
+      "iconURL": "/SaveImages/aeb3.png",
+      "contentURL": "/Saves/axitcatz-gen-2.melsave",
+      "fileSize": 453335
+    },
+    {
+      "saveId": "7f3a5d21-7d7a-4f6b-9a41-000000000004",
+      "author": "REPLACE_AUTHOR",
+      "name": "Typhoon K AC",
+      "type": "free",
+      "descriptions": [],
+      "iconURL": "/SaveImages/aeb2.png",
+      "contentURL": "/Saves/typhoon-k-ac.melsave",
+      "fileSize": 414689
+    },
+    {
+      "saveId": "7f3a5d21-7d7a-4f6b-9a41-000000000005",
+      "author": "REPLACE_AUTHOR",
+      "name": "Lighthouse",
+      "type": "free",
+      "descriptions": [],
+      "iconURL": "/SaveImages/aeb1.png",
+      "contentURL": "/Saves/lighthouse.melsave",
+      "fileSize": 775444
+    }
+  ]
+}
