@@ -11,7 +11,7 @@
       "type": "free",
       "descriptions": ["good for rp","shoots best","Beautiful"],
       "iconURL": "https://melon-workshop-api.onrender.com/ModImages/aez5.png",
-      "contentURL": "https://melon-workshop-api.onrender.com/Mods/nef-gun.melmod",
+      "contentURL": "https://melon-workshop-api.onrender.com/Mods/Nef gun.melmod",
       "fileSize": 59331
     },
     {
@@ -21,7 +21,7 @@
       "type": "free",
       "descriptions": ["3 layered","Beautiful"],
       "iconURL": "https://melon-workshop-api.onrender.com/ModImages/aez4.png",
-      "contentURL": "https://melon-workshop-api.onrender.com/Mods/shark.melmod",
+      "contentURL": "https://melon-workshop-api.onrender.com/Mods/Shark.melmod",
       "fileSize": 43008
     },
     {
@@ -31,7 +31,7 @@
       "type": "free",
       "descriptions": ["three-layered","looks like a cactus"],
       "iconURL": "https://melon-workshop-api.onrender.com/ModImages/aez3.png",
-      "contentURL": "https://melon-workshop-api.onrender.com/Mods/cactus.melmod",
+      "contentURL": "https://melon-workshop-api.onrender.com/Mods/Cactus.melmod",
       "fileSize": 28897
     },
     {
@@ -41,7 +41,7 @@
       "type": "free",
       "descriptions": ["shoots","detailed"],
       "iconURL": "https://melon-workshop-api.onrender.com/ModImages/aez2.png",
-      "contentURL": "https://melon-workshop-api.onrender.com/Mods/firefly.melmod",
+      "contentURL": "https://melon-workshop-api.onrender.com/Mods/Firefly.melmod",
       "fileSize": 32010
     },
     {
@@ -51,7 +51,7 @@
       "type": "free",
       "descriptions": ["logs trees","Beautiful design"],
       "iconURL": "https://melon-workshop-api.onrender.com/ModImages/aez1.png",
-      "contentURL": "https://melon-workshop-api.onrender.com/Mods/logger.melmod",
+      "contentURL": "https://melon-workshop-api.onrender.com/Mods/Logger.melmod",
       "fileSize": 22477
     }
   ],
@@ -63,7 +63,7 @@
       "type": "free",
       "descriptions": ["destroys","best for roleplays","superior design"],
       "iconURL": "https://melon-workshop-api.onrender.com/SaveImages/aeb5.png",
-      "contentURL": "https://melon-workshop-api.onrender.com/Saves/dunkleosteus.melsave",
+      "contentURL": "https://melon-workshop-api.onrender.com/Saves/Dunkleosteus.melsave",
       "fileSize": 753531
     },
     {
@@ -73,7 +73,7 @@
       "type": "free",
       "descriptions": ["12 cylinder engine"],
       "iconURL": "https://melon-workshop-api.onrender.com/SaveImages/aeb4.png",
-      "contentURL": "https://melon-workshop-api.onrender.com/Saves/12-cylinder-engine.melsave",
+      "contentURL": "https://melon-workshop-api.onrender.com/Saves/12 cylinder engine.melsave",
       "fileSize": 342927
     },
     {
@@ -83,7 +83,7 @@
       "type": "free",
       "descriptions": ["generational z","destroys melons"],
       "iconURL": "https://melon-workshop-api.onrender.com/SaveImages/aeb3.png",
-      "contentURL": "https://melon-workshop-api.onrender.com/Saves/axitcatz-gen-2.melsave",
+      "contentURL": "https://melon-workshop-api.onrender.com/Saves/Axitcatz gen 2.melsave",
       "fileSize": 453335
     },
     {
@@ -93,7 +93,7 @@
       "type": "free",
       "descriptions": ["goes foward/reverse","good for rp"],
       "iconURL": "https://melon-workshop-api.onrender.com/SaveImages/aeb2.png",
-      "contentURL": "https://melon-workshop-api.onrender.com/Saves/typhoon-k-ac.melsave",
+      "contentURL": "https://melon-workshop-api.onrender.com/Saves/Typhoon K AC.melsave",
       "fileSize": 414689
     },
     {
@@ -103,7 +103,7 @@
       "type": "free",
       "descriptions": ["highly detailed design","Beautiful"],
       "iconURL": "https://melon-workshop-api.onrender.com/SaveImages/aeb1.png",
-      "contentURL": "https://melon-workshop-api.onrender.com/Saves/lighthouse.melsave",
+      "contentURL": "https://melon-workshop-api.onrender.com/Saves/Lighthouse.melsave",
       "fileSize": 775444
     }
   ]
